@@ -1,0 +1,29 @@
+function calculate(){
+
+let fx=document.getElementById("fx").value
+let dfx=document.getElementById("dfx").value
+
+let x0=parseFloat(document.getElementById("x0").value)
+let tol=parseFloat(document.getElementById("tol").value)
+
+let error=1
+let iteration=0
+
+while(error>tol && iteration<50){
+
+let f=eval(fx.replace(/x/g,x0))
+let df=eval(dfx.replace(/x/g,x0))
+
+let x1=x0-(f/df)
+
+error=Math.abs(x1-x0)
+
+x0=x1
+iteration++
+
+}
+
+document.getElementById("output").innerHTML=
+"Root ≈ "+x0+"<br>Iterations: "+iteration
+
+}

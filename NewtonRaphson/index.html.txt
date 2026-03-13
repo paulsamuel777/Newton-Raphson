@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Newton Raphson Method</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Newton Raphson Method</h1>
+
+<label>Function f(x)</label>
+<input type="text" id="fx" placeholder="Example: x*x*x - 4*x - 9">
+
+<label>Derivative f'(x)</label>
+<input type="text" id="dfx" placeholder="Example: 3*x*x - 4">
+
+<label>Initial Guess (x0)</label>
+<input type="number" id="x0">
+
+<label>Tolerance</label>
+<input type="number" id="tol" value="0.0001">
+
+<button onclick="calculate()">Calculate Root</button>
+
+<div id="output"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
